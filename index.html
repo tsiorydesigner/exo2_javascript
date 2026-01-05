@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Formulaire Js2 </title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h2>Ajouter une personne</h2>
+            <form id="userForm">
+                <div class="form-group">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" required>
+                </div>
+                <div class="form-group">
+                    <label for="age">Âge :</label>
+                    <input type="number" id="age" min="1" max="120" required>
+                </div>
+                <button type="submit" class="btn-submit">Envoyer</button>
+            </form>
+        </div>
+
+        <div class="table-section">
+            <button class="print-btn" onclick="window.print()">🖨️ Imprimer la page</button>
+            <h2><span class="list-icon">👥</span>Liste des personnes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Âge</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <tr>
+                        <td colspan="4" class="empty-message">Aucune personne ajoutée</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+        
+        <script src="js/main.js"></script>
+</body>
+</html>
